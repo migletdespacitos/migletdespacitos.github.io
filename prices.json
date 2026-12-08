@@ -1,61 +1,61 @@
 {
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-07",
   "quotes": [
     {
       "symbol": "NVDA",
-      "date": "2026-12-04",
-      "close": 138.81,
-      "prev_close": 150.57,
-      "change_pct": -7.81
+      "date": "2026-12-07",
+      "close": 130.87,
+      "prev_close": 138.81,
+      "change_pct": -5.72
     },
     {
       "symbol": "VOO",
-      "date": "2026-12-04",
-      "close": 669.37,
-      "prev_close": 679.48,
-      "change_pct": -1.49
+      "date": "2026-12-07",
+      "close": 662.89,
+      "prev_close": 669.37,
+      "change_pct": -0.97
     },
     {
       "symbol": "MSFT",
-      "date": "2026-12-04",
-      "close": 450.0,
-      "prev_close": 467.11,
-      "change_pct": -3.66
+      "date": "2026-12-07",
+      "close": 458.57,
+      "prev_close": 450.0,
+      "change_pct": 1.9
     },
     {
       "symbol": "SMH",
-      "date": "2026-12-04",
-      "close": 440.79,
-      "prev_close": 469.17,
-      "change_pct": -6.05
+      "date": "2026-12-07",
+      "close": 423.32,
+      "prev_close": 440.79,
+      "change_pct": -3.96
     },
     {
       "symbol": "GOOGL",
-      "date": "2026-12-04",
-      "close": 285.39,
-      "prev_close": 291.71,
-      "change_pct": -2.17
+      "date": "2026-12-07",
+      "close": 287.75,
+      "prev_close": 285.39,
+      "change_pct": 0.83
     },
     {
       "symbol": "QQQ",
-      "date": "2026-12-04",
-      "close": 654.41,
-      "prev_close": 672.16,
-      "change_pct": -2.64
+      "date": "2026-12-07",
+      "close": 644.16,
+      "prev_close": 654.41,
+      "change_pct": -1.57
     },
     {
       "symbol": "AMZN",
-      "date": "2026-12-04",
-      "close": 254.52,
-      "prev_close": 258.78,
-      "change_pct": -1.65
+      "date": "2026-12-07",
+      "close": 255.26,
+      "prev_close": 254.52,
+      "change_pct": 0.29
     },
     {
       "symbol": "AMD",
-      "date": "2026-12-04",
-      "close": 451.14,
-      "prev_close": 490.43,
-      "change_pct": -8.01
+      "date": "2026-12-07",
+      "close": 428.69,
+      "prev_close": 451.14,
+      "change_pct": -4.98
     }
   ]
 }
