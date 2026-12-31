@@ -1,61 +1,61 @@
 {
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "quotes": [
     {
       "symbol": "NVDA",
-      "date": "2026-12-29",
-      "close": 140.11,
-      "prev_close": 141.85,
-      "change_pct": -1.23
+      "date": "2026-12-30",
+      "close": 136.67,
+      "prev_close": 140.11,
+      "change_pct": -2.46
     },
     {
       "symbol": "VOO",
-      "date": "2026-12-29",
-      "close": 676.87,
-      "prev_close": 679.22,
-      "change_pct": -0.35
+      "date": "2026-12-30",
+      "close": 670.86,
+      "prev_close": 676.87,
+      "change_pct": -0.89
     },
     {
       "symbol": "MSFT",
-      "date": "2026-12-29",
-      "close": 461.84,
-      "prev_close": 463.73,
-      "change_pct": -0.41
+      "date": "2026-12-30",
+      "close": 462.17,
+      "prev_close": 461.84,
+      "change_pct": 0.07
     },
     {
       "symbol": "SMH",
-      "date": "2026-12-29",
-      "close": 444.03,
-      "prev_close": 451.88,
-      "change_pct": -1.74
+      "date": "2026-12-30",
+      "close": 437.14,
+      "prev_close": 444.03,
+      "change_pct": -1.55
     },
     {
       "symbol": "GOOGL",
-      "date": "2026-12-29",
-      "close": 285.55,
-      "prev_close": 290.16,
-      "change_pct": -1.59
+      "date": "2026-12-30",
+      "close": 282.05,
+      "prev_close": 285.55,
+      "change_pct": -1.23
     },
     {
       "symbol": "QQQ",
-      "date": "2026-12-29",
-      "close": 674.72,
-      "prev_close": 678.67,
-      "change_pct": -0.58
+      "date": "2026-12-30",
+      "close": 669.63,
+      "prev_close": 674.72,
+      "change_pct": -0.75
     },
     {
       "symbol": "AMZN",
-      "date": "2026-12-29",
-      "close": 273.99,
-      "prev_close": 274.04,
-      "change_pct": -0.02
+      "date": "2026-12-30",
+      "close": 271.84,
+      "prev_close": 273.99,
+      "change_pct": -0.78
     },
     {
       "symbol": "AMD",
-      "date": "2026-12-29",
-      "close": 476.95,
-      "prev_close": 484.13,
-      "change_pct": -1.48
+      "date": "2026-12-30",
+      "close": 473.05,
+      "prev_close": 476.95,
+      "change_pct": -0.82
     }
   ]
 }
